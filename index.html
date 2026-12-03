@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atharv Gujare: Python Automation Developer for Hire</title>
+  <meta name="description" content="Freelance Python automation developer: web scraping, Excel reports, PDF data extraction, data cleaning and alert bots that save businesses hours every week." />
+  <meta property="og:title" content="Atharv Gujare: Python Automation Developer" />
+  <meta property="og:description" content="Scripts and tools that save businesses hours of manual work every week." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">AG<span>.</span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn-small">Hire me</a>
+      </nav>
+      <button class="theme-toggle" aria-label="Toggle dark mode">🌓</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <p class="badge"><span class="dot"></span> Available for freelance work</p>
+      <h1>I automate the <span class="gradient">boring, repetitive work</span> that eats your week.</h1>
+      <p class="lead">
+        Hi, I'm <strong>Atharv Gujare</strong>, a Python automation developer. I build scrapers, Excel and PDF tools,
+        data pipelines and alert bots that turn hours of manual work into a single command.
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn">Tell me what to automate</a>
+        <a href="#projects" class="btn btn-ghost">See my work</a>
+      </div>
+      <ul class="stats">
+        <li><strong data-count="6">0</strong> open-source tools</li>
+        <li><strong data-count="100">0</strong>% with tests + CI</li>
+        <li><strong data-count="24">0</strong>h reply time</li>
+      </ul>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title">What I can automate for you</h2>
+        <p class="section-sub">If you do it every week by hand, it can probably be a script.</p>
+        <div class="grid grid-3">
+          <article class="card"><div class="icon">🕷️</div><h3>Web Scraping</h3>
+            <p>Product prices, listings, leads and competitor monitoring, delivered as CSV, Excel or a database.</p></article>
+          <article class="card"><div class="icon">📊</div><h3>Excel & Sheets Automation</h3>
+            <p>Merge messy exports, clean the data and generate formatted reports with charts in one click.</p></article>
+          <article class="card"><div class="icon">📄</div><h3>PDF & Document Automation</h3>
+            <p>Pull data out of invoices and statements, or generate PDFs in bulk and email them automatically.</p></article>
+          <article class="card"><div class="icon">🧹</div><h3>Data Cleaning</h3>
+            <p>Deduplicate, standardize phones, emails and dates, and validate lists before they reach your CRM.</p></article>
+          <article class="card"><div class="icon">🔔</div><h3>Alerts & Monitoring</h3>
+            <p>Get a Telegram, Slack or email message the moment a price, rate, stock level or page changes.</p></article>
+          <article class="card"><div class="icon">🔗</div><h3>APIs & Integrations</h3>
+            <p>Connect your tools, schedule jobs on a server or free on GitHub Actions, and keep secrets safe.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">Every one is open source with tests, CI and a quick-start guide. That's how I deliver client work too.</p>
+        <div class="filters" role="tablist">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="data">Data & Excel</button>
+          <button class="filter" data-filter="docs">PDF & Documents</button>
+          <button class="filter" data-filter="web">Web & Alerts</button>
+        </div>
+        <div class="grid grid-3 projects">
+          <article class="card project" data-category="web">
+            <div class="thumb thumb-1">Price Tracker</div>
+            <h3>Competitor Price Tracker</h3>
+            <p>Scrapes product prices on a schedule, stores history in SQLite and alerts on price drops.</p>
+            <ul class="tags"><li>requests</li><li>BeautifulSoup</li><li>SQLite</li></ul>
+            <div class="links"><a href="https://github.com/atharvgujare7/price-tracker-scraper">View code ↗</a></div>
+          </article>
+          <article class="card project" data-category="data">
+            <div class="thumb thumb-2">Excel Reports</div>
+            <h3>Excel Report Automation</h3>
+            <p>Turns several messy sales exports into one formatted Excel report with summaries and charts.</p>
+            <ul class="tags"><li>pandas</li><li>openpyxl</li></ul>
+            <div class="links"><a href="https://github.com/atharvgujare7/excel-report-automation">View code ↗</a></div>
+          </article>
+          <article class="card project" data-category="docs">
+            <div class="thumb thumb-3">Invoices</div>
+            <h3>Bulk Invoice Generator</h3>
+            <p>Builds a PDF invoice for every client from a spreadsheet and emails them all in one go.</p>
+            <ul class="tags"><li>reportlab</li><li>smtplib</li><li>Decimal</li></ul>
+            <div class="links"><a href="https://github.com/atharvgujare7/invoice-generator">View code ↗</a></div>
+          </article>
+          <article class="card project" data-category="docs">
+            <div class="thumb thumb-4">PDF → Excel</div>
+            <h3>PDF Invoice Data Extractor</h3>
+            <p>Reads a folder of PDF invoices into Excel and flags any invoice whose totals don't add up.</p>
+            <ul class="tags"><li>pdfplumber</li><li>pandas</li><li>regex</li></ul>
+            <div class="links"><a href="https://github.com/atharvgujare7/pdf-data-extractor">View code ↗</a></div>
+          </article>
+          <article class="card project" data-category="data">
+            <div class="thumb thumb-5">Data Cleaner</div>
+            <h3>CSV / Excel Data Cleaner</h3>
+            <p>Fixes phones, emails, dates and amounts, removes duplicates and reports every issue it finds.</p>
+            <ul class="tags"><li>pandas</li><li>openpyxl</li></ul>
+            <div class="links"><a href="https://github.com/atharvgujare7/data-cleaner">View code ↗</a></div>
+          </article>
+          <article class="card project" data-category="web">
+            <div class="thumb thumb-6">Alerts Bot</div>
+            <h3>API & Website Alerts Bot</h3>
+            <p>Watches APIs and pages and sends Telegram, Slack or email alerts. Runs free on GitHub Actions.</p>
+            <ul class="tags"><li>requests</li><li>YAML</li><li>GitHub Actions</li></ul>
+            <div class="links"><a href="https://github.com/atharvgujare7/api-alerts-bot">View code ↗</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section">
+      <div class="container">
+        <h2 class="section-title">How we'll work together</h2>
+        <p class="section-sub">Simple and transparent, with no surprises.</p>
+        <ol class="steps">
+          <li><span>1</span><h3>Show me the task</h3><p>Send a sample file or describe the manual steps. I'll suggest the simplest way to automate it.</p></li>
+          <li><span>2</span><h3>Fixed quote</h3><p>You get the scope, price and delivery date in writing before any work starts.</p></li>
+          <li><span>3</span><h3>Build & test</h3><p>I build it on your real data, with tests, and show you results along the way.</p></li>
+          <li><span>4</span><h3>Hand-over</h3><p>You get the code, a plain-English guide on how to run it, and support for bug fixes after delivery.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container about">
+        <div>
+          <h2 class="section-title">About me</h2>
+          <p>
+            I'm a Python developer who focuses on practical automation for small businesses, agencies and teams.
+            I care about tools that keep working: clear error messages, safe defaults (dry runs before anything is sent),
+            secrets kept out of code, and tests so changes don't break things later.
+          </p>
+          <p>I work with clients worldwide and usually reply within 24 hours.</p>
+          <a href="https://github.com/atharvgujare7" class="btn btn-ghost">My GitHub profile</a>
+        </div>
+        <div>
+          <h3>Skills</h3>
+          <ul class="skills">
+            <li>Python</li><li>pandas</li><li>openpyxl</li><li>Excel</li>
+            <li>requests</li><li>BeautifulSoup</li><li>Playwright / Selenium</li><li>pdfplumber</li>
+            <li>reportlab</li><li>SQLite</li><li>REST APIs</li><li>Telegram / Slack bots</li>
+            <li>SMTP email</li><li>pytest</li><li>GitHub Actions</li><li>Git</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact">
+        <h2 class="section-title">Have a task that eats your week?</h2>
+        <p class="section-sub">Tell me about it and I'll suggest how to automate it.</p>
+        <!-- To turn on the form: create a free form at https://formspree.io and replace YOUR_FORM_ID. -->
+        <form class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" hidden>
+          <div class="form-row">
+            <label>Name<input type="text" name="name" required /></label>
+            <label>Email<input type="email" name="email" required /></label>
+          </div>
+          <label>What do you do by hand today?<textarea name="message" rows="5" required></textarea></label>
+          <button type="submit" class="btn">Send message</button>
+          <p class="form-status" aria-live="polite"></p>
+        </form>
+        <div class="socials">
+          <a href="https://github.com/atharvgujare7" class="btn">Contact me via GitHub</a>
+          <!-- Add your links, e.g.:
+          <a href="mailto:you@example.com">Email</a>
+          <a href="https://www.upwork.com/freelancers/YOUR_ID">Upwork</a>
+          <a href="https://www.fiverr.com/YOUR_USERNAME">Fiverr</a>
+          <a href="https://www.linkedin.com/in/YOUR_USERNAME">LinkedIn</a>
+          -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Atharv Gujare · Python automation · Hosted on GitHub Pages</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
